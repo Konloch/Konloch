@@ -14,6 +14,11 @@ This is a collection of my Open Source Works. These are projects I've developed 
 </tr>
 
 <tr>
+<td><a href="https://konloch.com/Jaxon/stargazers"><img height="30" src="https://img.shields.io/github/stars/Konloch/Jaxon?style=social"></a></td>
+<td><a href="https://konloch.com/Jaxon/">Jaxon</a> - Java to Native compiler (SJC Fork).</td>
+</tr>
+
+<tr>
 <td><a href="https://konloch.com/OpenIRCd/stargazers"><img height="30" src="https://img.shields.io/github/stars/Konloch/OpenIRCd?style=social"></a></td>
 <td><a href="https://konloch.com/OpenIRCd/">OpenIRCd</a> - High performant Java IRC daemon.</td>
 </tr>
